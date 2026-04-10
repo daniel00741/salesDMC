@@ -1,4 +1,4 @@
-# Proyecto: Predecir Ventas Telefono Celular
+# Proyecto: Modelo de prediccion de ventas
 
 Modelo predictivo que cubra las necesidades, para potenciar la
 marca y realizar una venta más efectiva de equipos de comunicacion.
