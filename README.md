@@ -1,20 +1,18 @@
 # Proyecto: Predecir Ventas Telefono Celular
 
-Airlines es una empresa de transporte aéreo que recientemente realizó una alianza con
-una empresa de telecomunicaciones para la venta de equipos de comunicación.
-Elabora un modelo predictivo que cubra las necesidades de la aerolínea, para potenciar la
+Modelo predictivo que cubra las necesidades, para potenciar la
 marca y realizar una venta más efectiva de equipos de comunicacion.
 
 # Estructura
 ```
-mle_ventas/
+sales/
 ├─ src/
 │  ├─ make_dataset.py
 │  ├─ train_model.py
 │  └─ predict_model.py
 ├─ notebooks/
-│  ├─ N2_BuildingScripts.ipynb
-│  └─ N1_model_project_aerolinea.ipynb
+│  ├─ Building.ipynb
+│  └─ model.ipynb
 ├─ data/
 ├─ models/
 ├─ requirements.txt
@@ -24,11 +22,11 @@ mle_ventas/
 # Pasos para la ejecución
 ## Paso 1: Clonar el Proyecto
 ```
-git clone https://github.com/<USER>/mle-ventas.git
+git clone https://github.com/<USER>/salesDMC.git
 ```
 ## Paso 2: Instalar los pre-requisitos
 ```
-cd mle-ventas/
+cd salesDMC/
 
 pip install -r requirements.txt
 ```
